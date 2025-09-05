@@ -35,5 +35,4 @@ pip install pandas
 ## Customization
 - The script infers units for tags if not provided in the metadata. You can adjust the logic in `main.py` as needed.
 
-## Title
-**IIoT Sensor Data Wide-to-Long Transformation and Aggregation**
+
